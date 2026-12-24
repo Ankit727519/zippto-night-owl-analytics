@@ -1,0 +1,3 @@
+experiment_group,total_users,night_orders,delivery_fee_revenue,net_revenue,variable_contribution,contribution_per_assigned_user
+control,20902,13589,339725.0,1725602.99,842317.99,40.2984
+free_delivery,21098,15754,0.0,1610978.58,586968.58,27.8211

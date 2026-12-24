@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
+
+# Environment variables
+.env
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Raw dataset
+data/raw/
+
+# Intermediate CSV files
+data/processed/*.csv
+
+# Temporary database files
+*.wal
+# Internal data investigation reports
+reports/duplicate_investigation.csv
+reports/data_inspection.txt
+reports/cleaning_report.json
+
+# Database temporary files
+*.duckdb.wal

@@ -1,0 +1,16 @@
+{
+    "raw_rows": 340249,
+    "raw_utc_rows": 102224,
+    "exact_duplicates": 1133,
+    "normalized_duplicates": 2569,
+    "total_duplicates_removed": 3702,
+    "test_orders_removed": 900,
+    "matched_refunds": 10005,
+    "unmatched_refunds": 0,
+    "cleaned_delivered_orders": 316981,
+    "cleaned_refund_rows": 10005,
+    "cancelled_orders": 8661,
+    "night_orders_since_launch": 29343,
+    "delivered_orders_since_launch": 173726,
+    "total_refund_amount": 3374553.45
+}

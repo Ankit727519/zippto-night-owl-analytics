@@ -1,0 +1,18 @@
+{
+    "control_orders_per_user": 0.6501291742416994,
+    "treatment_orders_per_user": 0.74670584889563,
+    "experiment_lift_pct": 14.854997818945158,
+    "t_statistic": 6.391413745619907,
+    "p_value": 1.660975049317833e-10,
+    "statistically_significant": true,
+    "difference_in_orders_per_user": 0.0965766746539306,
+    "confidence_interval_lower": 0.06696001601422705,
+    "confidence_interval_upper": 0.12619333329363416,
+    "estimated_incremental_orders": 2037.5746818486277,
+    "night_fixed_cost": 2060800.0,
+    "night_variable_margin_per_order": 48.70962650035769,
+    "actual_night_orders": 29343,
+    "break_even_night_orders": 42308,
+    "additional_orders_required": 12965,
+    "required_order_growth_pct": 44.184302900180626
+}
