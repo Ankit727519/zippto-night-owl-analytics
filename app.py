@@ -17,24 +17,23 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 st.markdown("""
-    <style>
-        .stDeployButton {
-            display: none !important;
-        }
+<style>
 
-        [data-testid="stToolbar"] {
-            display: none !important;
-        }
+.stDeployButton {
+    display: none;
+}
 
-        #MainMenu {
-            visibility: hidden;
-        }
+#MainMenu {
+    visibility: hidden;
+}
 
-        footer {
-            visibility: hidden;
-        }
-    </style>
+footer {
+    visibility: hidden;
+}
+
+</style>
 """, unsafe_allow_html=True)
+
 st.sidebar.title("🌙 ZIPPTO")
 
 st.sidebar.caption("NIGHT OWL ANALYTICS")
